@@ -41,10 +41,11 @@ const MAX_STOP_OFFSET_M = 150;
 const ON_TRACE_M = 0.5;
 
 let graph;
+let stopsData;
 
 beforeAll(() => {
     const routesData = JSON.parse(readFileSync(join(ROOT, 'routes.json'), 'utf8'));
-    const stopsData = JSON.parse(readFileSync(join(ROOT, 'stops.json'), 'utf8'));
+    stopsData = JSON.parse(readFileSync(join(ROOT, 'stops.json'), 'utf8'));
     buildIndexes(routesData, stopsData);
     resetJourneyGeometry();
     graph = buildJourneyGraph();
@@ -111,7 +112,8 @@ describe('patternPositions (every committed variant)', () => {
                 if (offset > worstOffset) worstOffset = offset;
             }
         }
-        expect(checked).toBeGreaterThanOrEqual(1000);
+        // Every variant the raw file carries was projected, not merely "many".
+        expect(checked).toBe(Object.keys(stopsData.patterns).length);
         expect(worstOffset).toBeLessThan(MAX_STOP_OFFSET_M);
     });
 

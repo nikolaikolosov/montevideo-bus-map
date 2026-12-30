@@ -7,6 +7,7 @@
  * each of which renders only the variants that get there.
  */
 import { test, expect } from '@playwright/test';
+import { formatPlaceName } from '../../src/utils.js';
 import { openMap, renderLine, datasetHeadsigns } from './helpers.js';
 
 const chips = (page) => page.locator('#destinationChips .destination-chip');
@@ -16,9 +17,10 @@ const renderState = (page) => page.evaluate(() => window.__mvdGetRenderState());
  * The headsign of line 104 the narrowing tests pick. A fixture, not a count, so
  * it cannot follow the data on its own: when a feed retires it, the guard says
  * so up front instead of a click waiting out the timeout for a chip that cannot
- * appear — pick another of the line's headsigns.
+ * appear — pick another of the line's headsigns ("Pocitos" went with the summer
+ * timetable of 2026-12-28). direction-arrows.spec.js picks the same one.
  */
-const PICK = 'Pocitos';
+const PICK = 'Plaza Independencia';
 
 async function expectPickInData(page) {
     expect(
@@ -35,10 +37,13 @@ test('a selected line offers its destinations, and the old variants row is gone'
 
     await expect(page.locator('#destinations')).toBeVisible();
     // The "all" chip, then one per headsign the data gives line 104 — which a
-    // feed update moves (7 → 6 when "Playa Malvín" went on 2026-10-09).
+    // feed update moves (7 → 6 when "Playa Malvín" went on 2026-10-09). Compared
+    // as shown: the feed's "18 De Julio Y …" reads "18 de Julio y …" on the chip,
+    // by a rule tests/js/utils.test.js pins.
     const headsigns = await datasetHeadsigns(page, '104');
     await expect(chips(page)).toHaveCount(headsigns.length + 1);
-    expect((await chips(page).allTextContents()).slice(1).sort()).toEqual(headsigns);
+    const shown = (await chips(page).allTextContents()).slice(1).sort();
+    expect(shown).toEqual(headsigns.map((h) => formatPlaceName(h)).sort());
     await expect(chips(page).first()).toHaveAttribute('aria-pressed', 'true');
     await expect(page.locator('#statVariants')).toHaveCount(0);
 });

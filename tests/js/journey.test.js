@@ -343,10 +343,11 @@ describe('planJourney (synthetic network)', () => {
 
 describe('planJourney (real data)', () => {
     let graph;
+    let stopsData;
 
     beforeAll(() => {
         const routesData = JSON.parse(readFileSync(join(ROOT, 'routes.json'), 'utf8'));
-        const stopsData = JSON.parse(readFileSync(join(ROOT, 'stops.json'), 'utf8'));
+        stopsData = JSON.parse(readFileSync(join(ROOT, 'stops.json'), 'utf8'));
         buildIndexes(routesData, stopsData);
         resetJourneyGraph();
         graph = buildJourneyGraph();
@@ -355,8 +356,14 @@ describe('planJourney (real data)', () => {
     it('indexes every stop and every route variant', () => {
         expect(graph.codes.length).toBe(uniqueStopsData.length);
         expect(graph.patterns.length).toBe(stopsByVariant.size);
-        expect(graph.codes.length).toBeGreaterThanOrEqual(4000);
-        expect(graph.patterns.length).toBeGreaterThanOrEqual(1000);
+        // Against the raw file, by identity: the indexes also hold the synthetic
+        // network above, so a count could hide real entries lost behind it — and
+        // a literal floor breaks on a seasonal feed (967 variants in summer 2026).
+        const indexed = new Set(graph.patterns.map((p) => String(p.variantId)));
+        expect(Object.keys(stopsData.patterns).filter((v) => !indexed.has(v))).toEqual([]);
+        const known = new Set(graph.codes);
+        const stopCodes = stopsData.features.map((f) => f.properties.COD_UBIC_P);
+        expect(stopCodes.filter((code) => !known.has(code))).toEqual([]);
     });
 
     it('builds a symmetric walk graph inside the configured radius', () => {

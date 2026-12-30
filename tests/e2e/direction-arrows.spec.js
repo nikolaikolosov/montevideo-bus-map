@@ -9,7 +9,7 @@
  * between the strands rather than on one.
  */
 import { test, expect } from '@playwright/test';
-import { openMap, renderLine, setView } from './helpers.js';
+import { openMap, renderLine, setView, datasetHeadsigns } from './helpers.js';
 
 const arrows = (page) => page.locator('.route-arrow');
 
@@ -63,10 +63,17 @@ test('a downstream view shows which way the bus goes', async ({ page }) => {
 });
 
 test('a picked destination shows them too', async ({ page }) => {
+    // A fixture of the feed, like PICK in destination-picker.spec.js: say so when
+    // it is retired instead of waiting out the timeout on an empty map.
+    const headsign = 'Plaza Independencia';
     await openMap(page, { theme: 'dark' });
-    await page.evaluate(() => {
-        location.hash = '#/linea/104/destino/Pocitos';
-    });
+    expect(
+        await datasetHeadsigns(page, '104'),
+        `line 104 no longer carries "${headsign}" in the data`,
+    ).toContain(headsign);
+    await page.evaluate((h) => {
+        location.hash = `#/linea/104/destino/${encodeURIComponent(h)}`;
+    }, headsign);
     await page.waitForFunction(() => window.__mvdGetRenderState().sections > 0);
     await expect(arrows(page).first()).toBeAttached();
 });
