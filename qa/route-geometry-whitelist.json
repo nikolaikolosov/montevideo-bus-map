@@ -121,6 +121,17 @@
       "radiusM": 30,
       "status": "real",
       "reason": "WOBBLE devM 7.7 m over a 318 m window. Re-reviewed 2026-07-27 with the chord removed from the shape evidence (corridorFollowsData). Every chord available to the old measure was biased: the reference's own chord over the projected stretch slides wherever the corridor is laterally offset and under-reports, the corridor's chord adds a constant offset that makes a real weave read one-sided, and growing a window on a raw trace is impossible at all (8° over 120 m against P90 jitter of 1.9 m). BUG means pipeline-introduced, so the question asked now is whether the corridor left the data: across this window it tracks a single reference to within 1.9 m (bar 4.4 m, the simplify epsilon) and darts off it and back by at most 1.5 m (bar 6 m = 2 x WOBBLE_SIDE_M). The shape is the data's, not the pipeline's. Power checked against the pre-re-centring pipeline, where the phase sawtooth is real: this rule leaves 15 of 28 WOBBLE findings unexplained there, including every ground-truth carriageway alternation (7.3-10.6 m of dart, about half the 14.2 m P90 carriageway separation). Supersedes the 2026-07-27 verdicts of PR #36 (max chord deviation only, missed two-sidedness), PR #37 (reference required to grow its own window) and PR #38 (projection chord, under-reported here by 1.8-6.2 m)."
+    },
+    {
+      "class": "KINK",
+      "line": "316",
+      "lonLat": [
+        -56.06774,
+        -34.79121
+      ],
+      "radiusM": 30,
+      "status": "known-bug",
+      "reason": "KINK turn 98 deg, flanks 12.6 m and 15.2 m, on the turnaround loop where line 316 ends. Accepted by the owner 2026-12-30 with the summer feed (valid 2026-12-28 to 2027-01-28). The loop is real, about 55 m across: one trace arrives and ends there, another starts 3.4 m away and leaves. The corridor draws it too small — its loop vertices sit up to 12.1 m from the nearest trace, 9.6 m at this corner — so the turn the street spreads around the loop lands on one vertex. The traces do not explain it: the closest swing over the same stretch is 63 deg, and 51 deg with arrival and departure joined, against 98 +/- 25. Cause measured on this site: with BUNDLE_SMOOTH_PASSES at 0 the worst offset falls from 12.1 m to 5.2 m and the corner to 89 deg; the rest comes from clustering (no kink at a quarter of the radius). Not introduced by this feed: on the 2026-10-09 data the same corner was drawn at 106 deg and 9.6 m, unflagged only because its outgoing flank measured 43 m (limit 35 m). Prune when smoothing stops shrinking terminal loops."
     }
   ]
 }

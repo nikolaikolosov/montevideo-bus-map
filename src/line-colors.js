@@ -536,6 +536,10 @@ export const LINE_COLORS = {
         dark: '#049393',
         light: '#005354',
     },
+    L49: {
+        dark: '#a4ddfe',
+        light: '#3492c0',
+    },
     L5: {
         dark: '#bc6800',
         light: '#6e3700',
@@ -553,8 +557,8 @@ export const LINE_COLORS = {
         light: '#8d4700',
     },
     L8: {
-        dark: '#a37800',
-        light: '#5e4200',
+        dark: '#95a707',
+        light: '#586400',
     },
     L9: {
         dark: '#75befd',
