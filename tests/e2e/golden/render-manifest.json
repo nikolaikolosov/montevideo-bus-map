@@ -2,7 +2,7 @@
  "2": {
   "sections": 41,
   "joints": 0,
-  "totalPoints": 183,
+  "totalPoints": 180,
   "colors": [
    "#fccb7e"
   ],
@@ -16,12 +16,12 @@
    -56.0711
   ],
   "stops": 193,
-  "labels": 7
+  "labels": 5
  },
  "17": {
-  "sections": 28,
+  "sections": 32,
   "joints": 0,
-  "totalPoints": 155,
+  "totalPoints": 158,
   "colors": [
    "#0ba4f8"
   ],
@@ -38,9 +38,9 @@
   "labels": 3
  },
  "21": {
-  "sections": 39,
+  "sections": 42,
   "joints": 0,
-  "totalPoints": 162,
+  "totalPoints": 171,
   "colors": [
    "#1ca2fd"
   ],
@@ -53,7 +53,7 @@
    -34.8648,
    -56.0208
   ],
-  "stops": 154,
+  "stops": 151,
   "labels": 4
  },
  "60": {
@@ -78,7 +78,7 @@
  "62": {
   "sections": 15,
   "joints": 0,
-  "totalPoints": 75,
+  "totalPoints": 74,
   "colors": [
    "#e469ae"
   ],
@@ -91,7 +91,7 @@
    -34.9015,
    -56.135
   ],
-  "stops": 56,
+  "stops": 57,
   "labels": 2
  },
  "64": {
@@ -133,9 +133,9 @@
   "labels": 3
  },
  "76": {
-  "sections": 45,
+  "sections": 42,
   "joints": 0,
-  "totalPoints": 183,
+  "totalPoints": 176,
   "colors": [
    "#60d291"
   ],
@@ -143,13 +143,13 @@
    4
   ],
   "bbox": [
-   -34.9271,
+   -34.927,
    -56.2557,
    -34.8625,
    -56.1509
   ],
-  "stops": 169,
-  "labels": 4
+  "stops": 167,
+  "labels": 3
  },
  "79": {
   "sections": 28,
@@ -206,12 +206,12 @@
    -56.1336
   ],
   "stops": 136,
-  "labels": 8
+  "labels": 9
  },
  "103": {
   "sections": 24,
   "joints": 0,
-  "totalPoints": 133,
+  "totalPoints": 131,
   "colors": [
    "#f16779"
   ],
@@ -228,9 +228,9 @@
   "labels": 8
  },
  "104": {
-  "sections": 32,
+  "sections": 29,
   "joints": 0,
-  "totalPoints": 184,
+  "totalPoints": 181,
   "colors": [
    "#b59a07"
   ],
@@ -249,7 +249,7 @@
  "105": {
   "sections": 20,
   "joints": 0,
-  "totalPoints": 122,
+  "totalPoints": 123,
   "colors": [
    "#c277e3"
   ],
@@ -263,7 +263,7 @@
    -56.0208
   ],
   "stops": 148,
-  "labels": 8
+  "labels": 7
  },
  "106": {
   "sections": 3,
@@ -287,7 +287,7 @@
  "109": {
   "sections": 11,
   "joints": 0,
-  "totalPoints": 76,
+  "totalPoints": 77,
   "colors": [
    "#7c91fd"
   ],
@@ -306,7 +306,7 @@
  "110": {
   "sections": 10,
   "joints": 0,
-  "totalPoints": 90,
+  "totalPoints": 91,
   "colors": [
    "#3d9800"
   ],
@@ -320,7 +320,7 @@
    -56.1323
   ],
   "stops": 159,
-  "labels": 5
+  "labels": 6
  },
  "111": {
   "sections": 18,
@@ -377,12 +377,12 @@
    -56.1048
   ],
   "stops": 99,
-  "labels": 4
+  "labels": 3
  },
  "115": {
   "sections": 27,
   "joints": 0,
-  "totalPoints": 111,
+  "totalPoints": 112,
   "colors": [
    "#bf6500"
   ],
@@ -418,9 +418,9 @@
   "labels": 2
  },
  "117": {
-  "sections": 11,
+  "sections": 10,
   "joints": 0,
-  "totalPoints": 56,
+  "totalPoints": 53,
   "colors": [
    "#70e9f9"
   ],
@@ -433,7 +433,7 @@
    -34.9015,
    -56.1576
   ],
-  "stops": 57,
+  "stops": 56,
   "labels": 3
  },
  "121": {
@@ -458,7 +458,7 @@
  "124": {
   "sections": 19,
   "joints": 0,
-  "totalPoints": 132,
+  "totalPoints": 130,
   "colors": [
    "#fc90bd"
   ],
@@ -468,16 +468,16 @@
   "bbox": [
    -34.9107,
    -56.2941,
-   -34.8686,
+   -34.8687,
    -56.1916
   ],
   "stops": 99,
-  "labels": 5
+  "labels": 4
  },
  "125": {
   "sections": 18,
   "joints": 0,
-  "totalPoints": 96,
+  "totalPoints": 97,
   "colors": [
    "#6fc0fd"
   ],
@@ -496,7 +496,7 @@
  "127": {
   "sections": 30,
   "joints": 0,
-  "totalPoints": 151,
+  "totalPoints": 153,
   "colors": [
    "#f0d17d"
   ],
@@ -510,12 +510,12 @@
    -56.1916
   ],
   "stops": 198,
-  "labels": 7
+  "labels": 6
  },
  "128": {
   "sections": 25,
   "joints": 0,
-  "totalPoints": 139,
+  "totalPoints": 138,
   "colors": [
    "#c675df"
   ],
@@ -528,13 +528,13 @@
    -34.8179,
    -56.135
   ],
-  "stops": 140,
+  "stops": 139,
   "labels": 5
  },
  "130": {
-  "sections": 13,
+  "sections": 16,
   "joints": 0,
-  "totalPoints": 99,
+  "totalPoints": 100,
   "colors": [
    "#61b341"
   ],
@@ -551,9 +551,9 @@
   "labels": 5
  },
  "133": {
-  "sections": 25,
+  "sections": 22,
   "joints": 0,
-  "totalPoints": 133,
+  "totalPoints": 122,
   "colors": [
    "#049868"
   ],
@@ -566,7 +566,7 @@
    -34.8434,
    -56.1916
   ],
-  "stops": 206,
+  "stops": 203,
   "labels": 4
  },
  "135": {
@@ -648,7 +648,7 @@
  "142": {
   "sections": 13,
   "joints": 0,
-  "totalPoints": 108,
+  "totalPoints": 112,
   "colors": [
    "#16cee6"
   ],
@@ -662,7 +662,7 @@
    -55.9956
   ],
   "stops": 137,
-  "labels": 6
+  "labels": 5
  },
  "143": {
   "sections": 17,
@@ -686,7 +686,7 @@
  "144": {
   "sections": 24,
   "joints": 0,
-  "totalPoints": 110,
+  "totalPoints": 111,
   "colors": [
    "#8d8bfd"
   ],
@@ -700,12 +700,12 @@
    -56.1209
   ],
   "stops": 126,
-  "labels": 5
+  "labels": 3
  },
  "145": {
-  "sections": 46,
+  "sections": 43,
   "joints": 0,
-  "totalPoints": 203,
+  "totalPoints": 197,
   "colors": [
    "#b04ecc"
   ],
@@ -737,13 +737,13 @@
    -34.7961,
    -56.1762
   ],
-  "stops": 168,
-  "labels": 5
+  "stops": 169,
+  "labels": 4
  },
  "148": {
-  "sections": 25,
+  "sections": 23,
   "joints": 0,
-  "totalPoints": 155,
+  "totalPoints": 147,
   "colors": [
    "#d6ccfe"
   ],
@@ -752,17 +752,17 @@
   ],
   "bbox": [
    -34.9107,
-   -56.2705,
-   -34.7612,
+   -56.2695,
+   -34.7646,
    -56.1762
   ],
   "stops": 173,
-  "labels": 7
+  "labels": 5
  },
  "149": {
   "sections": 33,
   "joints": 0,
-  "totalPoints": 172,
+  "totalPoints": 170,
   "colors": [
    "#f6ce7d"
   ],
@@ -781,7 +781,7 @@
  "150": {
   "sections": 18,
   "joints": 0,
-  "totalPoints": 124,
+  "totalPoints": 130,
   "colors": [
    "#9e84fb"
   ],
@@ -791,16 +791,16 @@
   "bbox": [
    -34.9046,
    -56.2202,
-   -34.742,
+   -34.7416,
    -56.1762
   ],
-  "stops": 179,
+  "stops": 183,
   "labels": 3
  },
  "151": {
   "sections": 27,
   "joints": 0,
-  "totalPoints": 188,
+  "totalPoints": 187,
   "colors": [
    "#4db550"
   ],
@@ -857,7 +857,7 @@
  "157": {
   "sections": 16,
   "joints": 0,
-  "totalPoints": 110,
+  "totalPoints": 109,
   "colors": [
    "#7f63ee"
   ],
@@ -871,12 +871,12 @@
    -56.1635
   ],
   "stops": 124,
-  "labels": 6
+  "labels": 4
  },
  "158": {
   "sections": 20,
   "joints": 0,
-  "totalPoints": 138,
+  "totalPoints": 132,
   "colors": [
    "#17d3c4"
   ],
@@ -890,12 +890,12 @@
    -56.1622
   ],
   "stops": 144,
-  "labels": 4
+  "labels": 5
  },
  "163": {
   "sections": 34,
   "joints": 0,
-  "totalPoints": 177,
+  "totalPoints": 176,
   "colors": [
    "#70e9f5"
   ],
@@ -928,12 +928,12 @@
    -56.1082
   ],
   "stops": 140,
-  "labels": 8
+  "labels": 7
  },
  "174": {
-  "sections": 35,
+  "sections": 33,
   "joints": 0,
-  "totalPoints": 167,
+  "totalPoints": 166,
   "colors": [
    "#0eb68b"
   ],
@@ -990,7 +990,7 @@
  "181": {
   "sections": 18,
   "joints": 0,
-  "totalPoints": 101,
+  "totalPoints": 99,
   "colors": [
    "#ff9a64"
   ],
@@ -999,7 +999,7 @@
   ],
   "bbox": [
    -34.9152,
-   -56.2138,
+   -56.2137,
    -34.8496,
    -56.1355
   ],
@@ -1026,9 +1026,9 @@
   "labels": 3
  },
  "183": {
-  "sections": 15,
+  "sections": 12,
   "joints": 0,
-  "totalPoints": 98,
+  "totalPoints": 92,
   "colors": [
    "#0ca7eb"
   ],
@@ -1041,13 +1041,13 @@
    -34.8496,
    -56.1358
   ],
-  "stops": 84,
+  "stops": 83,
   "labels": 7
  },
  "185": {
-  "sections": 43,
+  "sections": 42,
   "joints": 0,
-  "totalPoints": 178,
+  "totalPoints": 172,
   "colors": [
    "#f26873"
   ],
@@ -1058,15 +1058,15 @@
    -34.9111,
    -56.2796,
    -34.8544,
-   -56.1349
+   -56.135
   ],
-  "stops": 165,
-  "labels": 10
+  "stops": 158,
+  "labels": 7
  },
  "186": {
   "sections": 42,
   "joints": 0,
-  "totalPoints": 180,
+  "totalPoints": 178,
   "colors": [
    "#9886fd"
   ],
@@ -1083,9 +1083,9 @@
   "labels": 3
  },
  "187": {
-  "sections": 23,
+  "sections": 26,
   "joints": 0,
-  "totalPoints": 92,
+  "totalPoints": 100,
   "colors": [
    "#c9a2fd"
   ],
@@ -1099,12 +1099,12 @@
    -56.1585
   ],
   "stops": 76,
-  "labels": 4
+  "labels": 3
  },
  "188": {
-  "sections": 14,
+  "sections": 12,
   "joints": 0,
-  "totalPoints": 69,
+  "totalPoints": 66,
   "colors": [
    "#83cd77"
   ],
@@ -1117,13 +1117,13 @@
    -34.873,
    -56.1647
   ],
-  "stops": 75,
-  "labels": 3
+  "stops": 74,
+  "labels": 4
  },
  "191": {
   "sections": 28,
   "joints": 0,
-  "totalPoints": 134,
+  "totalPoints": 132,
   "colors": [
    "#fec6a7"
   ],
@@ -1137,12 +1137,12 @@
    -56.135
   ],
   "stops": 115,
-  "labels": 5
+  "labels": 4
  },
  "192": {
-  "sections": 39,
+  "sections": 37,
   "joints": 0,
-  "totalPoints": 133,
+  "totalPoints": 128,
   "colors": [
    "#fe93a1"
   ],
@@ -1159,9 +1159,9 @@
   "labels": 6
  },
  "195": {
-  "sections": 39,
+  "sections": 37,
   "joints": 0,
-  "totalPoints": 188,
+  "totalPoints": 186,
   "colors": [
    "#de3a49"
   ],
@@ -1174,7 +1174,7 @@
    -34.8311,
    -56.1159
   ],
-  "stops": 232,
+  "stops": 241,
   "labels": 5
  },
  "199": {
@@ -1199,7 +1199,7 @@
  "300": {
   "sections": 20,
   "joints": 0,
-  "totalPoints": 91,
+  "totalPoints": 89,
   "colors": [
    "#a4b1fd"
   ],
@@ -1218,7 +1218,7 @@
  "306": {
   "sections": 43,
   "joints": 0,
-  "totalPoints": 231,
+  "totalPoints": 232,
   "colors": [
    "#fec1cf"
   ],
@@ -1232,12 +1232,12 @@
    -56.0206
   ],
   "stops": 258,
-  "labels": 9
+  "labels": 8
  },
  "316": {
-  "sections": 24,
+  "sections": 21,
   "joints": 0,
-  "totalPoints": 140,
+  "totalPoints": 136,
   "colors": [
    "#4b74f6"
   ],
@@ -1251,7 +1251,7 @@
    -56.0677
   ],
   "stops": 134,
-  "labels": 6
+  "labels": 5
  },
  "328": {
   "sections": 45,
@@ -1275,7 +1275,7 @@
  "329": {
   "sections": 44,
   "joints": 0,
-  "totalPoints": 228,
+  "totalPoints": 210,
   "colors": [
    "#ca40a1"
   ],
@@ -1284,17 +1284,17 @@
   ],
   "bbox": [
    -34.9271,
-   -56.2705,
-   -34.7612,
+   -56.2601,
+   -34.7873,
    -56.135
   ],
-  "stops": 236,
-  "labels": 6
+  "stops": 211,
+  "labels": 4
  },
  "330": {
-  "sections": 10,
+  "sections": 13,
   "joints": 0,
-  "totalPoints": 78,
+  "totalPoints": 82,
   "colors": [
    "#04976d"
   ],
@@ -1308,12 +1308,12 @@
    -56.1425
   ],
   "stops": 107,
-  "labels": 3
+  "labels": 4
  },
  "370": {
   "sections": 40,
   "joints": 0,
-  "totalPoints": 206,
+  "totalPoints": 205,
   "colors": [
    "#fe9a6c"
   ],
@@ -1346,12 +1346,12 @@
    -56.1621
   ],
   "stops": 135,
-  "labels": 4
+  "labels": 3
  },
  "402": {
   "sections": 22,
   "joints": 0,
-  "totalPoints": 132,
+  "totalPoints": 131,
   "colors": [
    "#c145b2"
   ],
@@ -1365,12 +1365,12 @@
    -56.1048
   ],
   "stops": 140,
-  "labels": 4
+  "labels": 5
  },
  "404": {
-  "sections": 23,
+  "sections": 21,
   "joints": 0,
-  "totalPoints": 102,
+  "totalPoints": 98,
   "colors": [
    "#70ebeb"
   ],
@@ -1384,12 +1384,12 @@
    -56.1104
   ],
   "stops": 113,
-  "labels": 3
+  "labels": 4
  },
  "405": {
   "sections": 28,
   "joints": 0,
-  "totalPoints": 150,
+  "totalPoints": 147,
   "colors": [
    "#e696e6"
   ],
@@ -1403,7 +1403,7 @@
    -56.1233
   ],
   "stops": 184,
-  "labels": 8
+  "labels": 6
  },
  "407": {
   "sections": 25,
@@ -1427,7 +1427,7 @@
  "409": {
   "sections": 28,
   "joints": 0,
-  "totalPoints": 156,
+  "totalPoints": 158,
   "colors": [
    "#8c8300"
   ],
@@ -1441,12 +1441,12 @@
    -56.1762
   ],
   "stops": 175,
-  "labels": 6
+  "labels": 5
  },
  "427": {
-  "sections": 46,
+  "sections": 42,
   "joints": 0,
-  "totalPoints": 223,
+  "totalPoints": 214,
   "colors": [
    "#8eebbe"
   ],
@@ -1459,13 +1459,13 @@
    -34.8175,
    -56.0834
   ],
-  "stops": 267,
-  "labels": 7
+  "stops": 264,
+  "labels": 4
  },
  "456": {
-  "sections": 22,
+  "sections": 25,
   "joints": 0,
-  "totalPoints": 103,
+  "totalPoints": 108,
   "colors": [
    "#646cf4"
   ],
@@ -1479,12 +1479,12 @@
    -56.1393
   ],
   "stops": 137,
-  "labels": 3
+  "labels": 2
  },
  "468": {
   "sections": 27,
   "joints": 0,
-  "totalPoints": 188,
+  "totalPoints": 190,
   "colors": [
    "#de3c37"
   ],
@@ -1498,12 +1498,12 @@
    -56.0835
   ],
   "stops": 227,
-  "labels": 6
+  "labels": 5
  },
  "494": {
   "sections": 36,
   "joints": 0,
-  "totalPoints": 207,
+  "totalPoints": 204,
   "colors": [
    "#efc0fe"
   ],
@@ -1517,7 +1517,7 @@
    -56.1242
   ],
   "stops": 242,
-  "labels": 8
+  "labels": 7
  },
  "495": {
   "sections": 23,
@@ -1541,7 +1541,7 @@
  "505": {
   "sections": 22,
   "joints": 0,
-  "totalPoints": 117,
+  "totalPoints": 119,
   "colors": [
    "#c36200"
   ],
@@ -1555,12 +1555,12 @@
    -56.118
   ],
   "stops": 124,
-  "labels": 4
+  "labels": 3
  },
  "522": {
   "sections": 26,
   "joints": 0,
-  "totalPoints": 153,
+  "totalPoints": 156,
   "colors": [
    "#ed7429"
   ],
@@ -1574,12 +1574,12 @@
    -56.1348
   ],
   "stops": 174,
-  "labels": 3
+  "labels": 2
  },
  "524": {
   "sections": 17,
   "joints": 0,
-  "totalPoints": 84,
+  "totalPoints": 83,
   "colors": [
    "#007df3"
   ],
@@ -1593,7 +1593,7 @@
    -56.1916
   ],
   "stops": 105,
-  "labels": 3
+  "labels": 2
  },
  "526": {
   "sections": 43,
@@ -1919,9 +1919,9 @@
   "labels": 3
  },
  "G8": {
-  "sections": 14,
+  "sections": 3,
   "joints": 0,
-  "totalPoints": 79,
+  "totalPoints": 40,
   "colors": [
    "#049489"
   ],
@@ -1929,12 +1929,12 @@
    4
   ],
   "bbox": [
-   -34.7996,
+   -34.7995,
    -56.2343,
    -34.7307,
    -56.1808
   ],
-  "stops": 112,
+  "stops": 92,
   "labels": 2
  },
  "G10": {
@@ -1976,9 +1976,9 @@
   "labels": 4
  },
  "L1": {
-  "sections": 13,
+  "sections": 12,
   "joints": 0,
-  "totalPoints": 61,
+  "totalPoints": 55,
   "colors": [
    "#fe91af"
   ],
@@ -1988,10 +1988,10 @@
   "bbox": [
    -34.8706,
    -56.3753,
-   -34.8101,
+   -34.8102,
    -56.2725
   ],
-  "stops": 142,
+  "stops": 128,
   "labels": 3
  },
  "L2": {
@@ -2113,7 +2113,7 @@
   "joints": 0,
   "totalPoints": 42,
   "colors": [
-   "#a37800"
+   "#95a707"
   ],
   "weights": [
    4
@@ -2204,9 +2204,9 @@
   "labels": 2
  },
  "L15": {
-  "sections": 15,
+  "sections": 10,
   "joints": 0,
-  "totalPoints": 66,
+  "totalPoints": 51,
   "colors": [
    "#e8c4fe"
   ],
@@ -2214,12 +2214,12 @@
    4
   ],
   "bbox": [
-   -34.8797,
+   -34.8779,
    -56.3749,
    -34.8434,
    -56.2489
   ],
-  "stops": 119,
+  "stops": 116,
   "labels": 3
  },
  "L16": {
@@ -2261,9 +2261,9 @@
   "labels": 3
  },
  "L20": {
-  "sections": 15,
+  "sections": 3,
   "joints": 0,
-  "totalPoints": 76,
+  "totalPoints": 44,
   "colors": [
    "#f4befe"
   ],
@@ -2271,18 +2271,18 @@
    4
   ],
   "bbox": [
-   -34.8874,
-   -56.0863,
+   -34.8828,
+   -56.0834,
    -34.8497,
    -56.0476
   ],
-  "stops": 41,
+  "stops": 40,
   "labels": 1
  },
  "L22": {
-  "sections": 3,
+  "sections": 9,
   "joints": 0,
-  "totalPoints": 30,
+  "totalPoints": 50,
   "colors": [
    "#fec0d5"
   ],
@@ -2290,12 +2290,12 @@
    4
   ],
   "bbox": [
-   -34.8254,
-   -56.1813,
+   -34.8274,
+   -56.1812,
    -34.7976,
    -56.0868
   ],
-  "stops": 61,
+  "stops": 64,
   "labels": 3
  },
  "L23": {
@@ -2394,9 +2394,9 @@
   "labels": 2
  },
  "L29": {
-  "sections": 17,
+  "sections": 18,
   "joints": 0,
-  "totalPoints": 88,
+  "totalPoints": 85,
   "colors": [
    "#c09407"
   ],
@@ -2405,12 +2405,12 @@
   ],
   "bbox": [
    -34.8609,
-   -56.2358,
-   -34.7817,
+   -56.2335,
+   -34.7962,
    -56.1929
   ],
-  "stops": 125,
-  "labels": 3
+  "stops": 110,
+  "labels": 2
  },
  "L30": {
   "sections": 4,
@@ -2442,7 +2442,7 @@
    4
   ],
   "bbox": [
-   -34.8064,
+   -34.8063,
    -56.1709,
    -34.7812,
    -56.1281
@@ -2472,7 +2472,7 @@
  "L33": {
   "sections": 10,
   "joints": 0,
-  "totalPoints": 45,
+  "totalPoints": 46,
   "colors": [
    "#fec5b0"
   ],
@@ -2505,12 +2505,12 @@
    -56.2725
   ],
   "stops": 100,
-  "labels": 3
+  "labels": 2
  },
  "L36": {
-  "sections": 4,
+  "sections": 5,
   "joints": 0,
-  "totalPoints": 44,
+  "totalPoints": 48,
   "colors": [
    "#d23c8f"
   ],
@@ -2521,15 +2521,15 @@
    -34.8559,
    -56.1477,
    -34.8218,
-   -56.1002
+   -56.089
   ],
-  "stops": 55,
+  "stops": 57,
   "labels": 2
  },
  "L38": {
-  "sections": 11,
+  "sections": 14,
   "joints": 0,
-  "totalPoints": 51,
+  "totalPoints": 67,
   "colors": [
    "#cb5a00"
   ],
@@ -2537,13 +2537,13 @@
    4
   ],
   "bbox": [
-   -34.8748,
-   -56.2503,
+   -34.8952,
+   -56.2535,
    -34.8519,
    -56.2347
   ],
-  "stops": 34,
-  "labels": 2
+  "stops": 62,
+  "labels": 3
  },
  "L39": {
   "sections": 10,
@@ -2565,9 +2565,9 @@
   "labels": 2
  },
  "L41": {
-  "sections": 13,
+  "sections": 14,
   "joints": 0,
-  "totalPoints": 60,
+  "totalPoints": 62,
   "colors": [
    "#d29dfb"
   ],
@@ -2578,7 +2578,7 @@
    -34.8621,
    -56.1327,
    -34.8414,
-   -56.1108
+   -56.1107
   ],
   "stops": 37,
   "labels": 3
@@ -2597,15 +2597,34 @@
    -34.8559,
    -56.1475,
    -34.8218,
-   -56.1003
+   -56.0922
   ],
-  "stops": 57,
+  "stops": 59,
   "labels": 3
+ },
+ "L49": {
+  "sections": 12,
+  "joints": 0,
+  "totalPoints": 45,
+  "colors": [
+   "#a4ddfe"
+  ],
+  "weights": [
+   4
+  ],
+  "bbox": [
+   -34.8078,
+   -56.2358,
+   -34.7817,
+   -56.2155
+  ],
+  "stops": 31,
+  "labels": 2
  },
  "L77": {
   "sections": 6,
   "joints": 0,
-  "totalPoints": 52,
+  "totalPoints": 51,
   "colors": [
    "#e77a00"
   ],
@@ -2616,7 +2635,7 @@
    -34.8761,
    -56.2793,
    -34.8343,
-   -56.2489
+   -56.249
   ],
   "stops": 84,
   "labels": 2

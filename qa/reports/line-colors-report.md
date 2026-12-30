@@ -1,6 +1,6 @@
 # Line color palette — metrics report
 
-Generated: 2026-10-09 · mode: regenerate-all · lines: 138 (new: 138) · candidates: 480
+Generated: 2026-12-30 · mode: incremental · lines: 139 (new: 1) · candidates: 480
 
 Method: OKLab candidate palette (hue×ring grid, sRGB-gamut and ≥3:1
 contrast vs theme basemap proxy #0f172a / #f1f5f9), greedy max-min-ΔE
@@ -12,9 +12,9 @@ committed data.
 | Metric | dark | light |
 |---|---|---|
 | min in-clique ΔE | 0.0536 (stop 4925: L15 vs L26) | 0.0503 (stop 6987: 112 vs 456) |
-| min ΔE, stops with 2 lines (target 0.2) | 0.1755 (147 vs 148) | 0.1691 (149 vs 522) |
-| min ΔE, stops with 3–5 lines (target 0.12) | 0.1042 (192 vs 405) | 0.1007 (143 vs 145) |
-| min ΔE, stops with 6–10 lines (target 0.08) | 0.0713 (163 vs D1) | 0.0681 (145 vs 329) |
+| min ΔE, stops with 2 lines (target 0.2) | 0.1539 (148 vs G10) | 0.1574 (L12 vs L8) |
+| min ΔE, stops with 3–5 lines (target 0.12) | 0.1042 (192 vs 405) | 0.0960 (124 Sd vs L8) |
+| min ΔE, stops with 6–10 lines (target 0.08) | 0.0619 (117 vs 180) | 0.0612 (117 vs 180) |
 | min ΔE, stops with 11+ lines (target 0.06) | 0.0536 (L15 vs L26) | 0.0503 (112 vs 456) |
 | min in-clique ΔE, deuteranopia (report-only) | 0.0014 (stop 6987: 21 vs D5) | 0.0020 (stop 4756: 113 vs D1) |
 | min in-clique ΔE, protanopia (report-only) | 0.0033 (stop 3010: 111 vs 526) | 0.0015 (stop 4909: 79 vs 124 Sd) |

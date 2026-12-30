@@ -4,7 +4,7 @@
 > Dataset: committed routes.json / stops.json. Method: prepared traces
 > (trimToStops applied), same-line variant pairs sampled every 75 m,
 > parallel = axis angle ≤ 25°, near cap 40 m.
-> Representativeness: full network (138 lines), no cache, deterministic.
+> Representativeness: full network (139 lines), no cache, deterministic.
 
 ## Constants under test (src/config.js)
 
@@ -19,10 +19,10 @@
 
 |  | same direction | opposite direction |
 |---|---|---|
-| samples | 699886 | 640120 |
-| P50 | 0.0 m | 1.4 m |
-| P75 | — | 7.5 m |
-| P90 | 2.1 m | 14.2 m |
+| samples | 541468 | 498947 |
+| P50 | 0.0 m | 1.5 m |
+| P75 | — | 7.6 m |
+| P90 | 1.8 m | 14.9 m |
 | P99 | 10.0 m | — |
 
 Opposite-direction histogram (the 6–20 m band is the visible-duplicate
@@ -30,22 +30,22 @@ residue band of the smoothness oracle; share: 27.8 %):
 
 | band | samples |
 |---|---|
-| 0–4 m | 380709 |
-| 4–8 m | 112220 |
-| 8–12 m | 61925 |
-| 12–16 m | 33723 |
-| 16–20 m | 24209 |
-| 20–24 m | 14026 |
-| 24–28 m | 7141 |
-| 28–32 m | 3973 |
-| 32–36 m | 1456 |
-| 36–40 m | 738 |
+| 0–4 m | 293021 |
+| 4–8 m | 90360 |
+| 8–12 m | 46819 |
+| 12–16 m | 24940 |
+| 16–20 m | 19939 |
+| 20–24 m | 12038 |
+| 24–28 m | 6404 |
+| 28–32 m | 3571 |
+| 32–36 m | 1264 |
+| 36–40 m | 591 |
 
 ## Corner / segment stats (prepared traces)
 
-- corner vertices (60–150° turn): 13961, of which guard-protected
-  (both flanks > 55 m): 7666
-- segment length P50/P90/P99: 101 / 325 / 681 m
+- corner vertices (60–150° turn): 12682, of which guard-protected
+  (both flanks > 55 m): 6915
+- segment length P50/P90/P99: 100 / 323 / 677 m
 
 ## Assertion results
 

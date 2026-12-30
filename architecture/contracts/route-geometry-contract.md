@@ -248,9 +248,11 @@ feature at that location (auto-classified with the same measure run on the
 raw paths); **BUG** — pipeline-introduced, must match a reviewed
 `known-bug` whitelist entry (`qa/route-geometry-whitelist.json`) or the gate
 fails; stale entries fail too, so the known-bug list can only burn down.
-Current state (2026-07-27): 11 whitelist entries, **all `real`** — every
-contested WOBBLE, KINK and SELF-CROSS finding now carries its own measurement,
-and **the known-bug list is empty**. Each of the three classes needed the same
+Current state (2026-12-30): 12 whitelist entries — 11 `real` and **one
+`known-bug`**: the turnaround loop where line 316 ends, which smoothing draws up
+to 12 m inside its traces, so the turn lands on one 98° vertex. The list had been
+empty since 2026-07-27, when every contested WOBBLE, KINK and SELF-CROSS finding
+got its own measurement. Each of the three classes needed the same
 correction: compare the corridor against the data over the SAME stretch, rather
 than vertex-against-vertex. Down from 38 known-bug entries (13 KINK,
 22 WOBBLE, 2 SPIKE, 1 SELF-CROSS) at 2026-07-05, via node re-centring

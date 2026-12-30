@@ -164,9 +164,9 @@ beforeAll(() => {
 // there are — reads its value from the files instead, so it follows the data.
 describe('dataset shape (frozen)', () => {
     it('has the expected cardinalities', () => {
-        expect(routesByLine.size).toBe(138);
-        expect(routesData.features).toHaveLength(1084);
-        expect(uniqueStopsData).toHaveLength(4930);
+        expect(routesByLine.size).toBe(139);
+        expect(routesData.features).toHaveLength(967);
+        expect(uniqueStopsData).toHaveLength(4932);
     });
 });
 
